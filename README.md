@@ -19,5 +19,5 @@ npx @modelcontextprotocol/inspector
 
 Browser --> MCP Inspector --> Connect
 
-<img src="./media/MyMCPServer_1.png" width="500">
+<img src="./media/MyMCPServer_1.png" width="700">
 
